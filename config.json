@@ -1,0 +1,13 @@
+{
+  "year": 2026,
+  "monthIndex": 10,
+  "startDay": 1,
+  "endDay": 24,
+  "videoPath": "https://pub-58a93182a4854164bb50741b59dc2b73.r2.dev/",
+  "filePrefix": "Kapitel",
+  "videoExtensions": ["mp4", "webm", "ogv"],
+  "useLocalTime": true,
+  "backgroundImage": "assets/bg.jpg",
+  "backgroundSize": "cover",
+  "layoutMode": "scattered"
+}
