@@ -7,7 +7,7 @@
   "filePrefix": "Kapitel",
   "videoExtensions": ["mp4", "webm", "ogv"],
   "useLocalTime": true,
-  "backgroundImage": "assets/bg.jpg",
+  "backgroundImage": "assets/bg.png",
   "backgroundSize": "cover",
   "layoutMode": "scattered"
 }
